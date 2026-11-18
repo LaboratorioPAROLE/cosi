@@ -1,5 +1,9 @@
 # COSÌ - Catalogo Online dei Segnali discorsivi dell'Italiano
 
+<p align="center">
+  <img src="https://github.com/LaboratorioPAROLE/cosi/blob/main/docs/logo_cosi.png" alt="Descrizione" width="300" />
+</p>
+
 ## Membre e membri
 
 Miriam Voghera (PI), Andrea Sansò (PI), Iolanda Alfano, Raffaele Annunziata, Alfonsina Buoniconto, Giovanni Di Paola, Pasquale Esposito, Flavio Pisciotta, Giuseppe Pisegna, Carmela Sammarco, Luisa Troncone
